@@ -27,7 +27,7 @@
 This repository is dedicated to hosting the **MovieBox Lite v3** APK release in a clean, public distribution format. It is designed for users who want quick access to the APK file without source code or development artifacts. The repository also includes polished visual assets and a comprehensive README to make the release feel premium and professional.
 
 ## What's Included
-- [Latest APK release](https://github.com/surjolive/moviebox/releases/tag/v3) - Android APK installer file
+- [Latest APK release](https://github.com/surjolive/moviebox/releases) - Android APK installer file
 - `README.md` - repository release notes and usage guide
 - `assets/app-icon.svg` - app icon preview for branding
 - `assets/banner.svg` - hero banner for the README
