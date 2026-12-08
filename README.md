@@ -16,7 +16,7 @@
 <tr>
 <td align="center" bgcolor="#fff3cd">
 <strong>DOWNLOAD LATEST APK</strong><br />
-<a href="https://github.com/surjolive/moviebox/releases/download/v3/MovieBox.Lite.v3.Premium.apk"><strong>MovieBox Lite v3</strong></a><br />
+<a href="https://github.com/surjolive/moviebox/releases/download/New/MovieBox.v4.0.04.1127.03.Premium.apk"><strong>MovieBox Lite v3</strong></a><br />
 <sub>Latest release · MovieBox.Lite.v3.Premium.apk</sub>
 </td>
 </tr>
